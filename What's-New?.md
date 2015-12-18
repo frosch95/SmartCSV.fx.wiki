@@ -1,0 +1,17 @@
+## 18.12.2015
+* release of version 0.2
+* header validation
+* sidebar with clickable validation error messages
+* i18n
+* visual optimizations
+* some minor bugfixes
+* application remembers the last used directory
+* change state and alert dialog on exit
+* validation of doubles
+* validation if a value is part of a list of possible values
+
+## 02.12.2015
+* about dialog
+
+## 28.11.2015
+* release of version 0.1
