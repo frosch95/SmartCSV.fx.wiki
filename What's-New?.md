@@ -1,3 +1,8 @@
+## 30.12.2015
+* added fontawesomefx
+* fixed close bug when clicking the X in the window
+* about dialog with clickable links for 3rd party software
+
 ## 18.12.2015
 * release of version 0.2
 * header validation
