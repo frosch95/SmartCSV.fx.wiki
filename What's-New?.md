@@ -1,3 +1,6 @@
+## 11.01.2016
+* first version to load and store csv preferences 
+
 ## 30.12.2015
 * added fontawesomefx
 * fixed close bug when clicking the X in the window
