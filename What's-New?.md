@@ -1,3 +1,9 @@
+## 12.01.2016
+* release of version 0.3
+* preferences dialog
+* fixed save dialog
+* enable save menu items when csv file is loaded
+
 ## 11.01.2016
 * first version to load and store csv preferences 
 
