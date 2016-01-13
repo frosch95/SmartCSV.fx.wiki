@@ -1,3 +1,7 @@
+## 13.01.2016
+* toolbar
+* add and remove row 
+
 ## 12.01.2016
 * release of version 0.3
 * preferences dialog
