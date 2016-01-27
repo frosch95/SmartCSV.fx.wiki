@@ -1,3 +1,8 @@
+## 26.01.2016
+* removed error list
+* add clickable error side bar with pop over to have more editable space
+* add controlsfx to project 
+
 ## 13.01.2016
 * toolbar
 * add and remove row 
