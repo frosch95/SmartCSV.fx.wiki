@@ -1,3 +1,16 @@
+## 16.02.2016
+* fixed an issue, when no preferences.json file exists
+
+## 12.02.2016
+* status block to show if the whole csv file is valid or not
+* some minor bugfixes
+
+## 05.02.2016
+* made the column validation configs editable through context menu
+
+## 02.02.2016
+* replaced config with gson
+
 ## 26.01.2016
 * removed error list
 * add clickable error side bar with pop over to have more editable space
