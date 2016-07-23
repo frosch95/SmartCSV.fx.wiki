@@ -1,3 +1,6 @@
+## 23.07.2016
+* support of syntax highlighting in groovy part of validation editor. Thanks to [RichTextFX](https://github.com/TomasMikula/RichTextFX)
+
 ## 22.07.2016
 * improved validation performance
 * create a new validation file based on the loaded csv
