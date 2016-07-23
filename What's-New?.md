@@ -1,5 +1,5 @@
 ## 23.07.2016
-* support of syntax highlighting in groovy part of validation editor. Thanks to [RichTextFX](https://github.com/TomasMikula/RichTextFX)
+* support of syntax highlighting in groovy part of validation editor
 
 ## 22.07.2016
 * improved validation performance
