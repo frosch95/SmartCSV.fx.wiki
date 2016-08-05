@@ -95,6 +95,12 @@ _(Empty cells are not checked, see not empty validation)_
 The value can only be numerics and alphabetic characters.
 _(Empty cells are not checked, see not empty validation)_
 
+### unique
+
+	"unique" : true
+
+The value can only exist once in this column.
+
 ### regexp
 
 	"regexp" : "[0-9a-zA-Z]*"
