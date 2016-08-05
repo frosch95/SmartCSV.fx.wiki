@@ -1,4 +1,9 @@
 ## 23.07.2016
+* added unique validation
+* show line number
+* goto line action
+
+## 23.07.2016
 * support of syntax highlighting in groovy part of validation editor
 
 ## 22.07.2016
