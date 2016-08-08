@@ -1,3 +1,6 @@
+## 08.08.2016
+* refactored the validation algorithm to make it more maintainable and faster
+
 ## 05.08.2016
 * added unique validation
 * show line number
