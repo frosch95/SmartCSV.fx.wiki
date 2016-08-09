@@ -1,3 +1,6 @@
+## 09.08.2016
+* fixed the uniqueness validation
+
 ## 08.08.2016
 * refactored the validation algorithm to make it more maintainable and faster
 
