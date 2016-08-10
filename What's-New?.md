@@ -1,3 +1,7 @@
+## 10.08.2016
+* export errors into a log file
+* message on error side bar includes column name
+
 ## 09.08.2016
 * fixed the uniqueness validation
 
