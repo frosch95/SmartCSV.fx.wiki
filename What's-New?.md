@@ -1,3 +1,8 @@
+## 11.08.2016
+* no need for two checkboxes when it is a boolean rule
+* the most senseless combination of rules are not possible any more
+* min and max value spinner are dependent
+
 ## 10.08.2016
 * export errors into a log file
 * message on error side bar includes column name
