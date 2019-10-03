@@ -1,3 +1,14 @@
+## 03.10.2019
+* build for Java 13
+* fixed the main vs. java application problem
+
+## 22.08.2018
+* removed fxlauncher as no one is using it and it causes more maintenance work
+* updated depending libs
+
+## 06.10.2016
+* using fxlauncher to update the application automatically instead of deploying a complete zip file
+
 ## 22.09.2016
 * a subset of [JSON Table Schema](http://specs.frictionlessdata.io/json-table-schema/) is now used for validation configuration
 
