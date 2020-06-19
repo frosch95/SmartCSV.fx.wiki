@@ -1,5 +1,5 @@
 # Validation Configuration
-The configuration file for validations is a subset of [JSON Table Schema](http://specs.frictionlessdata.io/json-table-schema/ "JSON Table Schema"). 
+The configuration file for validations is a subset of [JSON Table Schema](https://specs.frictionlessdata.io/table-schema/ "JSON Table Schema"). 
 
 Full support of the standard is planned in future.
 
