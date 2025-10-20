@@ -1,3 +1,6 @@
+## 20.10.2025
+* build for Java 25
+
 ## 22.10.2019
 * build for Java 11 (as there is no need to build for Java 13)
 * setting changes encoding for CSV file to the preference dialog (Thx to [AOE Takashi](https://github.com/aoetk)  !)
